@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+authors:
+  - family-names: "Karmakar"
+    given-names: "Anwesa"
+    orcid: "https://orcid.org/0000-0002-6628-016X"
+    affiliation: "Los Alamos National Laboratory"
+title: "COSMO-SAC (2013)–Kikic–UFF: Open-Source Python Implementation for Organometallic Solubility and Solvation Thermodynamics"
+version: "1.0.0"
+date-released: 2026-12-18
+license: "MIT"
+repository-code: "https://github.com"
