@@ -56,7 +56,7 @@ Place your solute (`cosmors_frame_*.solute.orcacosmo`) and solvent (`cosmors_fra
 python cosmosac_2013_kikic_uff_adf_orca_batch.py
 ```
 
-By default, `cosmosac_2013_kikic_uff_adf_orca_batch.py` evaluates ferrocene in acetonitrile at $T = 297.0\text{ K}$ using `V_molar_solute = 135.33` $\mathrm{cm^3\,mol^{-1}}$, `V_molar_solvent = 52.86` $\mathrm{cm^3\,mol^{-1}}$, $T_m = 446.0\text{ K}$, and $\Delta H_{\mathrm{fus}} = 4.25\text{ kcal\,mol^{-1}}$, yielding:
+By default, `cosmosac_2013_kikic_uff_adf_orca_batch.py` evaluates ferrocene in acetonitrile at $T = 297.0\text{ K}$ using `V_molar_solute = 135.33` $\mathrm{cm^3\,mol^{-1}}$, `V_molar_solvent = 52.86` $\mathrm{cm^3\,mol^{-1}}$, $T_m = 446.0\text{ K}$, and $\Delta H_{\mathrm{fus}} = 4.25\text{ kcal\,mol}^{-1}$, yielding:
 * **Trajectory-Averaged SLE Solubility:** $C_{\mathrm{sat}} = 0.143 \pm 0.014\text{ mol\,L}^{-1}$ (Exp: $0.14\text{--}0.16\text{ mol\,L}^{-1}$)
 * **Total Activity Coefficient:** $\ln \gamma_1^{\mathrm{tot}} = 2.545 \pm 0.087$ ($\mu^{\mathrm{ex}} = 1.502 \pm 0.052\text{ kcal\,mol}^{-1}$)
 
