@@ -1,4 +1,4 @@
-[![DOI](https://zenodo.org)](https://doi.org)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25383412.svg)](https://doi.org/10.5281/zenodo.25383412)
 
 # COSMO-SAC (2013)–Kikic–UFF
 
