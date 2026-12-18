@@ -1,3 +1,5 @@
+[![DOI](https://zenodo.org)](https://doi.org)
+
 # COSMO-SAC (2013)–Kikic–UFF
 
 An open-source, license-free Python implementation of the **COSMO-SAC (2013)** segment activity coefficient thermodynamic model extended with **Kikic combinatorial volume scaling** ($V = A^{1.5}/6$) and **Universal Force Field (UFF)-derived dispersion parameters for iron ($\mathrm{Fe}$)**.
